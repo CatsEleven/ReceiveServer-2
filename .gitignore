@@ -1,0 +1,9 @@
+/model
+/mqtt
+.env
+/old
+__pycache__
+had-temp
+movies
+received_images
+processed_images
